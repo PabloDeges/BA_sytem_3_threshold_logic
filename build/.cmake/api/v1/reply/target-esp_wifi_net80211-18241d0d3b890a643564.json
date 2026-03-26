@@ -1,0 +1,132 @@
+{
+	"abstract" : true,
+	"artifacts" : 
+	[
+		{
+			"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_wifi/lib/esp32s2/libnet80211.a"
+		}
+	],
+	"backtrace" : 2,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"add_prebuilt_library",
+			"set_property"
+		],
+		"files" : 
+		[
+			"/Users/deges/Desktop/code/esp-idf/tools/cmake/utilities.cmake",
+			"/Users/deges/Desktop/code/esp-idf/components/esp_wifi/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 97,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 402,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 408,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 101,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"id" : "esp_wifi_net80211::@c33f1523799863800685",
+	"imported" : true,
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "__idf_esp_wifi::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_core::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_espnow::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_mesh::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_pp::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_smartconfig::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_wapi::@c33f1523799863800685"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "__idf_esp_wifi::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_core::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_espnow::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_mesh::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_pp::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_smartconfig::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_wapi::@c33f1523799863800685"
+		}
+	],
+	"name" : "esp_wifi_net80211",
+	"nameOnDisk" : "libnet80211.a",
+	"paths" : 
+	{
+		"build" : "esp-idf/esp_wifi",
+		"source" : "/Users/deges/Desktop/code/esp-idf/components/esp_wifi"
+	},
+	"sources" : [],
+	"type" : "STATIC_LIBRARY"
+}

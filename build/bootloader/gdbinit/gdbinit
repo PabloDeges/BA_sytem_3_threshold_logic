@@ -1,0 +1,2 @@
+source /Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/bootloader/gdbinit/symbols
+source /Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/bootloader/gdbinit/connect

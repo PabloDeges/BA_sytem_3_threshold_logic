@@ -1,0 +1,98 @@
+Command: /Users/deges/.espressif/python_env/idf6.1_py3.14_env/bin/python /Users/deges/Desktop/code/esp-idf/tools/idf_monitor.py -p /dev/cu.usbserial-10 -b 115200 --toolchain-prefix xtensa-esp32s2-elf- --target esp32s2 --revision 0 /Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/schwellenwert_irrig_sys_fw.elf /Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/bootloader/bootloader.elf -m '/Users/deges/.espressif/python_env/idf6.1_py3.14_env/bin/python' '/Users/deges/Desktop/code/esp-idf/tools/idf.py'
+ESP-ROM:esp32s2-rc4-20191025
+Build:Oct 25 2019
+rst:0x1 (POWERON),boot:0x9 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3ffe5110,len:0x168c
+load:0x4004a000,len:0xbfc
+load:0x4004e000,len:0x340c
+entry 0x4004a1b4
+[0;32mI (21) boot: ESP-IDF v6.1-dev-918-gb111c84f9e 2nd stage bootloader[0m
+[0;32mI (21) boot: compile time Mar 13 2026 14:23:10[0m
+[0;32mI (22) boot: chip revision: v1.0[0m
+[0;32mI (24) boot: efuse block revision: v0.2[0m
+[0;32mI (27) boot.esp32s2: SPI Speed      : 80MHz[0m
+[0;32mI (31) boot.esp32s2: SPI Mode       : DIO[0m
+[0;32mI (35) boot.esp32s2: SPI Flash Size : 4MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (43) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (59) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (65) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (72) boot: End of partition table[0m
+[0;32mI (75) esp_image: segment 0: paddr=00010020 vaddr=3f000020 size=1fcd4h (130260) map[0m
+[0;32mI (108) esp_image: segment 1: paddr=0002fcfc vaddr=3ffc8690 size=0031ch (   796) load[0m
+[0;32mI (109) esp_image: segment 2: paddr=00030020 vaddr=40080020 size=9eb44h (650052) map[0m
+[0;32mI (242) esp_image: segment 3: paddr=000ceb6c vaddr=3ffc89ac size=037b0h ( 14256) load[0m
+[0;32mI (245) esp_image: segment 4: paddr=000d2324 vaddr=40024000 size=14688h ( 83592) load[0m
+[0;32mI (266) esp_image: segment 5: paddr=000e69b4 vaddr=50000000 size=0005ch (    92) load[0m
+[0;32mI (277) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (277) boot: Disabling RNG early entropy source...[0m
+[0;32mI (287) cache: Instruction cache 	: size 8KB, 4Ways, cache line size 32Byte[0m
+[0;32mI (287) cache: Data cache 		: size 8KB, 4Ways, cache line size 32Byte[0m
+[0;32mI (302) cpu_start: Unicore app[0m
+[0;32mI (309) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (309) cpu_start: Pro cpu start user code[0m
+[0;32mI (309) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (311) app_init: Application information:[0m
+[0;32mI (315) app_init: Project name:     schwellenwert_irrig_sys_fw[0m
+[0;32mI (321) app_init: App version:      9aaa389-dirty[0m
+[0;32mI (325) app_init: Compile time:     Mar 13 2026 16:11:14[0m
+[0;32mI (330) app_init: ELF file SHA256:  b551787b0...[0m
+[0;32mI (334) app_init: ESP-IDF:          v6.1-dev-918-gb111c84f9e[0m
+[0;32mI (340) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (344) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (348) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (352) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (358) heap_init: At 3FFD0E88 len 0002B178 (172 KiB): RAM[0m
+[0;32mI (363) heap_init: At 3FFFC000 len 00003A10 (14 KiB): RAM[0m
+[0;32mI (368) heap_init: At 3FF9E000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (374) spi_flash: detected chip: generic[0m
+[0;32mI (377) spi_flash: flash io: dio[0m
+[0;32mI (392) main_task: Started on CPU0[0m
+[0;32mI (392) main_task: Calling app_main()[0m
+[0;32mI (412) sensor_node: ADC raw=3156  voltage=2.543V[0m
+[0;32mI (422) sensor_node: SHT40  temp=25.74°C  rh=30.73%[0m
+[0;32mI (422) sensor_node: 3428[0m
+[0;32mI (432) sensor_node: 3274[0m
+[0;32mI (442) sensor_node: 3322[0m
+[0;32mI (452) sensor_node: 3356[0m
+[0;32mI (462) sensor_node: 3626[0m
+[0;32mI (462) sensor_node: HX711 pre = 3401[0m
+[0;32mI (462) sensor_node: Pump cycle — activating for 4000 ms[0m
+[0;32mI (4462) sensor_node: 2996[0m
+[0;32mI (4472) sensor_node: 3145[0m
+[0;32mI (4492) sensor_node: 3209[0m
+[0;32mI (4502) sensor_node: 3264[0m
+[0;32mI (4512) sensor_node: 3116[0m
+[0;32mI (4522) wifi:wifi driver task: 3ffff81c, prio:23, stack:6656, core=0[0m
+[0;32mI (4522) wifi:wifi firmware version: 6a8253a[0m
+[0;32mI (4522) wifi:wifi certification version: v7.0[0m
+[0;32mI (4522) wifi:config NVS flash: enabled[0m
+[0;32mI (4532) wifi:config nano formatting: disabled[0m
+[0;32mI (4532) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (4532) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (4542) wifi:Init management short buffer num: 32[0m
+[0;32mI (4542) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (4552) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (4552) wifi:Init static rx buffer num: 10[0m
+[0;32mI (4552) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (4562) wifi_init: rx ba win: 6[0m
+[0;32mI (4562) wifi_init: accept mbox: 6[0m
+[0;32mI (4562) wifi_init: tcpip mbox: 32[0m
+[0;32mI (4572) wifi_init: udp mbox: 6[0m
+[0;32mI (4572) wifi_init: tcp mbox: 6[0m
+[0;32mI (4572) wifi_init: tcp tx win: 5760[0m
+[0;32mI (4582) wifi_init: tcp rx win: 5760[0m
+[0;32mI (4582) wifi_init: tcp mss: 1440[0m
+[0;32mI (4582) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (4592) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (4592) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (4602) phy_init: phy_version 2622,670ac9c,Aug  7 2025,14:25:31[0m
+[0;32mI (4652) wifi:mode : sta (cc:8d:a2:94:c2:86)[0m
+[0;32mI (4652) wifi:enable tsf[0m
+[0;33mW (7072) sensor_node: Wi-Fi disconnected[0m
+[1;31mE (7072) sensor_node: Wi-Fi connection failed[0m
+[1;31mE (7072) sensor_node: Skipping upload – no Wi-Fi[0m

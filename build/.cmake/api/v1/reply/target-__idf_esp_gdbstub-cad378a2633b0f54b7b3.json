@@ -1,0 +1,1622 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "esp-idf/esp_gdbstub/libesp_gdbstub.a"
+		}
+	],
+	"backtrace" : 2,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"idf_component_register",
+			"set_property",
+			"__component_set_dependencies",
+			"__component_set_all_dependencies",
+			"add_compile_options",
+			"add_compile_definitions",
+			"include_directories",
+			"target_include_directories",
+			"__component_add_include_dirs",
+			"add_c_compile_options"
+		],
+		"files" : 
+		[
+			"/Users/deges/Desktop/code/esp-idf/tools/cmake/component.cmake",
+			"/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/CMakeLists.txt",
+			"/Users/deges/Desktop/code/esp-idf/tools/cmake/utilities.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 26,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 492,
+				"parent" : 1
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 525,
+				"parent" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 360,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 363,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 342,
+				"parent" : 18
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 343,
+				"parent" : 18
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 477,
+				"parent" : 1
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 478,
+				"parent" : 1
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 476,
+				"parent" : 1
+			},
+			{
+				"command" : 9,
+				"file" : 0,
+				"line" : 494,
+				"parent" : 1
+			},
+			{
+				"command" : 8,
+				"file" : 0,
+				"line" : 321,
+				"parent" : 37
+			},
+			{
+				"command" : 9,
+				"file" : 0,
+				"line" : 495,
+				"parent" : 1
+			},
+			{
+				"command" : 8,
+				"file" : 0,
+				"line" : 321,
+				"parent" : 39
+			},
+			{
+				"command" : 8,
+				"file" : 0,
+				"line" : 321,
+				"parent" : 39
+			},
+			{
+				"command" : 10,
+				"file" : 0,
+				"line" : 479,
+				"parent" : 1
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 377,
+				"parent" : 42
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"compileDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 11,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 13,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 14,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 15,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 16,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 17,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 19,
+			"id" : "__idf_esp_hal_wdt::@b2961a5a9dc46e76b372"
+		}
+	],
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "@\"/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/toolchain/cflags\" -fdiagnostics-color=always"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-ffunction-sections"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fdata-sections"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wall"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Werror"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-error=unused-function"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-error=unused-variable"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-error=unused-but-set-variable"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-error=deprecated-declarations"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wextra"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-error=extra"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-unused-parameter"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-sign-compare"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-enum-conversion"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-gdwarf-4"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-ggdb"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Og"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fno-shrink-wrap"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fmacro-prefix-map=/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw=."
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fmacro-prefix-map=/Users/deges/Desktop/code/esp-idf=/IDF"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fstrict-volatile-bitfields"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fno-jump-tables"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fno-tree-switch-conversion"
+				},
+				{
+					"backtrace" : 43,
+					"fragment" : "-std=gnu23"
+				},
+				{
+					"backtrace" : 43,
+					"fragment" : "-Wno-old-style-declaration"
+				},
+				{
+					"backtrace" : 43,
+					"fragment" : "-fzero-init-padding-bits=all"
+				},
+				{
+					"backtrace" : 43,
+					"fragment" : "-fno-malloc-dce"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 35,
+					"define" : "ESP_PLATFORM"
+				},
+				{
+					"backtrace" : 35,
+					"define" : "IDF_VER=\"v6.1-dev-918-gb111c84f9e\""
+				},
+				{
+					"backtrace" : 2,
+					"define" : "SOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "SOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ"
+				},
+				{
+					"backtrace" : 35,
+					"define" : "_GLIBCXX_HAVE_POSIX_SEMAPHORE"
+				},
+				{
+					"backtrace" : 35,
+					"define" : "_GLIBCXX_USE_POSIX_SEMAPHORE"
+				},
+				{
+					"backtrace" : 35,
+					"define" : "_GNU_SOURCE"
+				},
+				{
+					"backtrace" : 35,
+					"define" : "_POSIX_READER_WRITER_LOCKS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 36,
+					"path" : "/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/config"
+				},
+				{
+					"backtrace" : 38,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/include"
+				},
+				{
+					"backtrace" : 40,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/private_include"
+				},
+				{
+					"backtrace" : 41,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/src/port/xtensa/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_libc/platform_include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/config/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/config/include/freertos"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/config/xtensa/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/FreeRTOS-Kernel/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/esp_additions/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/include/soc"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/dma/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/ldo/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/debug_probe/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/etm/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/mspi_timing_tuning/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/power_supply/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/modem/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/include/soc/esp32s2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/port/esp32s2/."
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/port/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/heap/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/heap/tlsf"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/log/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/soc/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/soc/esp32s2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/soc/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/soc/esp32s2/register"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/hal/platform_port/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/hal/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/hal/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_rom/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_rom/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_rom/esp32s2/include/esp32s2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_rom/esp32s2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_common/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_system/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_system/port/soc"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_system/port/include/private"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_stdio/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/xtensa/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/xtensa/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/xtensa/deprecated_include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_dma/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_dma/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_usb/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_usb/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/include/apps"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/lwip/src/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/freertos/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/esp32xx/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/esp32xx/include/arch"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/esp32xx/include/sys"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_wdt/include"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_wdt/esp32s2/include"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_timg/include"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_timg/esp32s2/include"
+				}
+			],
+			"language" : "C",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "@\"/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/toolchain/asmflags\""
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-ffunction-sections"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fdata-sections"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wall"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Werror"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-error=unused-function"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-error=unused-variable"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-error=unused-but-set-variable"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-error=deprecated-declarations"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wextra"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-error=extra"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-unused-parameter"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-sign-compare"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Wno-enum-conversion"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-gdwarf-4"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-ggdb"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-Og"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fno-shrink-wrap"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fmacro-prefix-map=/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw=."
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fmacro-prefix-map=/Users/deges/Desktop/code/esp-idf=/IDF"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fstrict-volatile-bitfields"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fno-jump-tables"
+				},
+				{
+					"backtrace" : 34,
+					"fragment" : "-fno-tree-switch-conversion"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 35,
+					"define" : "ESP_PLATFORM"
+				},
+				{
+					"backtrace" : 35,
+					"define" : "IDF_VER=\"v6.1-dev-918-gb111c84f9e\""
+				},
+				{
+					"backtrace" : 2,
+					"define" : "SOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "SOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ"
+				},
+				{
+					"backtrace" : 35,
+					"define" : "_GLIBCXX_HAVE_POSIX_SEMAPHORE"
+				},
+				{
+					"backtrace" : 35,
+					"define" : "_GLIBCXX_USE_POSIX_SEMAPHORE"
+				},
+				{
+					"backtrace" : 35,
+					"define" : "_GNU_SOURCE"
+				},
+				{
+					"backtrace" : 35,
+					"define" : "_POSIX_READER_WRITER_LOCKS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 36,
+					"path" : "/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/config"
+				},
+				{
+					"backtrace" : 38,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/include"
+				},
+				{
+					"backtrace" : 40,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/private_include"
+				},
+				{
+					"backtrace" : 41,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/src/port/xtensa/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_libc/platform_include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/config/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/config/include/freertos"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/config/xtensa/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/FreeRTOS-Kernel/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/esp_additions/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/include/soc"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/dma/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/ldo/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/debug_probe/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/etm/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/mspi_timing_tuning/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/power_supply/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/modem/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/include/soc/esp32s2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/port/esp32s2/."
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/port/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/heap/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/heap/tlsf"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/log/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/soc/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/soc/esp32s2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/soc/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/soc/esp32s2/register"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/hal/platform_port/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/hal/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/hal/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_rom/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_rom/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_rom/esp32s2/include/esp32s2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_rom/esp32s2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_common/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_system/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_system/port/soc"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_system/port/include/private"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_stdio/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/xtensa/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/xtensa/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/xtensa/deprecated_include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_dma/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_dma/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_usb/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_usb/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/include/apps"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/lwip/src/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/freertos/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/esp32xx/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/esp32xx/include/arch"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/esp32xx/include/sys"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_wdt/include"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_wdt/esp32s2/include"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_timg/include"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_timg/esp32s2/include"
+				}
+			],
+			"language" : "ASM",
+			"sourceIndexes" : 
+			[
+				4,
+				5
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"id" : "__idf_http_parser::@358cb9c2b49fd348008f"
+		}
+	],
+	"id" : "__idf_esp_gdbstub::@377a8c6ee3088554e323",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 20,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 21,
+			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 22,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 23,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 24,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 25,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 26,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 27,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 28,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 29,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 30,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 31,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 32,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 20,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 21,
+			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 22,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 23,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 24,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 25,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 26,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 27,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 28,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 29,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 30,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 31,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 32,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 33,
+			"id" : "__idf_esp_hal_wdt::@b2961a5a9dc46e76b372"
+		}
+	],
+	"linkLibraries" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "__idf_cxx::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 11,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 13,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 14,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 15,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 16,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 17,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 19,
+			"id" : "__idf_esp_hal_wdt::@b2961a5a9dc46e76b372"
+		}
+	],
+	"name" : "__idf_esp_gdbstub",
+	"nameOnDisk" : "libesp_gdbstub.a",
+	"paths" : 
+	{
+		"build" : "esp-idf/esp_gdbstub",
+		"source" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				4,
+				5
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/src/gdbstub.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/src/gdbstub_transport.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/src/packet.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/src/port/xtensa/gdbstub_xtensa.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 1,
+			"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/src/port/xtensa/gdbstub-entry.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 1,
+			"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_gdbstub/src/port/xtensa/xt_debugexception.S",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

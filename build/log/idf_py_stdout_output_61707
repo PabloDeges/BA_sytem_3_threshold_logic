@@ -1,0 +1,268 @@
+Command: /Users/deges/.espressif/python_env/idf6.1_py3.14_env/bin/python /Users/deges/Desktop/code/esp-idf/tools/idf_monitor.py -p /dev/cu.usbserial-110 -b 115200 --toolchain-prefix xtensa-esp32s2-elf- --target esp32s2 --revision 0 /Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/schwellenwert_irrig_sys_fw.elf /Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/bootloader/bootloader.elf -m '/Users/deges/.espressif/python_env/idf6.1_py3.14_env/bin/python' '/Users/deges/Desktop/code/esp-idf/tools/idf.py'
+ESP-ROM:esp32s2-rc4-20191025
+Build:Oct 25 2019
+rst:0x1 (POWERON),boot:0x9 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3ffe5110,len:0x168c
+load:0x4004a000,len:0xbfc
+load:0x4004e000,len:0x340c
+entry 0x4004a1b4
+[0;32mI (21) boot: ESP-IDF v6.1-dev-918-gb111c84f9e 2nd stage bootloader[0m
+[0;32mI (21) boot: compile time Mar 13 2026 14:12:42[0m
+[0;32mI (22) boot: chip revision: v1.0[0m
+[0;32mI (24) boot: efuse block revision: v0.2[0m
+[0;32mI (27) boot.esp32s2: SPI Speed      : 80MHz[0m
+[0;32mI (31) boot.esp32s2: SPI Mode       : DIO[0m
+[0;32mI (35) boot.esp32s2: SPI Flash Size : 4MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (43) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (59) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (65) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (72) boot: End of partition table[0m
+[0;32mI (75) esp_image: segment 0: paddr=00010020 vaddr=3f000020 size=2037ch (131964) map[0m
+[0;32mI (109) esp_image: segment 1: paddr=000303a4 vaddr=3ffc97e0 size=03afch ( 15100) load[0m
+[0;32mI (112) esp_image: segment 2: paddr=00033ea8 vaddr=40024000 size=0c170h ( 49520) load[0m
+[0;32mI (125) esp_image: segment 3: paddr=00040020 vaddr=40080020 size=9fe4ch (654924) map[0m
+[0;32mI (256) esp_image: segment 4: paddr=000dfe74 vaddr=40030170 size=09664h ( 38500) load[0m
+[0;32mI (266) esp_image: segment 5: paddr=000e94e0 vaddr=40070000 size=00040h (    64) load[0m
+[0;32mI (266) esp_image: segment 6: paddr=000e9528 vaddr=50000000 size=0005ch (    92) load[0m
+[0;32mI (280) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (280) boot: Disabling RNG early entropy source...[0m
+[0;32mI (290) cache: Instruction cache 	: size 8KB, 4Ways, cache line size 32Byte[0m
+[0;32mI (291) cache: Data cache 		: size 8KB, 4Ways, cache line size 32Byte[0m
+[0;32mI (306) cpu_start: Unicore app[0m
+[0;32mI (313) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (313) cpu_start: Pro cpu start user code[0m
+[0;32mI (313) cpu_start: cpu freq: 80000000 Hz[0m
+[0;32mI (315) app_init: Application information:[0m
+[0;32mI (319) app_init: Project name:     schwellenwert_irrig_sys_fw[0m
+[0;32mI (324) app_init: App version:      2505255-dirty[0m
+[0;32mI (329) app_init: Compile time:     Mar 13 2026 14:12:49[0m
+[0;32mI (334) app_init: ELF file SHA256:  a1fac83e3...[0m
+[0;32mI (338) app_init: ESP-IDF:          v6.1-dev-918-gb111c84f9e[0m
+[0;32mI (344) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (347) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (351) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (355) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (362) heap_init: At 3FFD2018 len 00029FE8 (167 KiB): RAM[0m
+[0;32mI (367) heap_init: At 3FFFC000 len 00003A10 (14 KiB): RAM[0m
+[0;32mI (372) heap_init: At 3FF9E040 len 00001FA8 (7 KiB): RTCRAM[0m
+[0;32mI (379) spi_flash: detected chip: generic[0m
+[0;32mI (381) spi_flash: flash io: dio[0m
+[0;32mI (396) main_task: Started on CPU0[0m
+[0;32mI (396) main_task: Calling app_main()[0m
+[0;32mI (416) sensor_node: ADC raw=3107  voltage=2.504V[0m
+[0;32mI (426) sensor_node: SHT40  temp=22.12°C  rh=40.15%[0m
+[0;32mI (426) sensor_node: -2421[0m
+[0;32mI (436) sensor_node: -2205[0m
+[0;32mI (446) sensor_node: -2296[0m
+[0;32mI (466) sensor_node: -2168[0m
+[0;32mI (476) sensor_node: -2088[0m
+[0;32mI (476) sensor_node: HX711 pre = -2235[0m
+[0;32mI (476) sensor_node: Pump cycle — activating for 4000 ms[0m
+[0;32mI (4476) sensor_node: -2458[0m
+[0;32mI (4486) sensor_node: -2502[0m
+[0;32mI (4496) sensor_node: -2583[0m
+[0;32mI (4516) sensor_node: -2462[0m
+[0;32mI (4526) sensor_node: -2496[0m
+[0;32mI (4536) wifi:wifi driver task: 3ffff8a0, prio:23, stack:6656, core=0[0m
+[0;32mI (4546) wifi:wifi firmware version: 6a8253a[0m
+[0;32mI (4546) wifi:wifi certification version: v7.0[0m
+[0;32mI (4546) wifi:config NVS flash: enabled[0m
+[0;32mI (4546) wifi:config nano formatting: disabled[0m
+[0;32mI (4546) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (4556) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (4556) wifi:Init management short buffer num: 32[0m
+[0;32mI (4566) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (4566) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (4576) wifi:Init static rx buffer num: 10[0m
+[0;32mI (4576) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (4586) wifi_init: rx ba win: 6[0m
+[0;32mI (4586) wifi_init: accept mbox: 6[0m
+[0;32mI (4586) wifi_init: tcpip mbox: 32[0m
+[0;32mI (4586) wifi_init: udp mbox: 6[0m
+[0;32mI (4596) wifi_init: tcp mbox: 6[0m
+[0;32mI (4596) wifi_init: tcp tx win: 5760[0m
+[0;32mI (4596) wifi_init: tcp rx win: 5760[0m
+[0;32mI (4606) wifi_init: tcp mss: 1440[0m
+[0;32mI (4606) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (4606) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (4616) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (4626) phy_init: phy_version 2622,670ac9c,Aug  7 2025,14:25:31[0m
+[0;32mI (4676) wifi:mode : sta (cc:8d:a2:94:c2:86)[0m
+[0;32mI (4676) wifi:enable tsf[0m
+[0;33mW (7106) sensor_node: Wi-Fi disconnected[0m
+[1;31mE (7106) sensor_node: Wi-Fi connection failed[0m
+[1;31mE (7106) sensor_node: Skipping upload – no Wi-Fi[0m
+[0;32mI (7106) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+ESP-ROM:esp32s2-rc4-20191025
+Build:Oct 25 2019
+rst:0x1 (POWERON),boot:0x9 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3ffe5110,len:0x168c
+load:0x4004a000,len:0xbfc
+load:0x4004e000,len:0x340c
+entry 0x4004a1b4
+[0;32mI (21) boot: ESP-IDF v6.1-dev-918-gb111c84f9e 2nd stage bootloader[0m
+[0;32mI (21) boot: compile time Mar 13 2026 14:12:42[0m
+[0;32mI (22) boot: chip revision: v1.0[0m
+[0;32mI (24) boot: efuse block revision: v0.2[0m
+[0;32mI (27) boot.esp32s2: SPI Speed      : 80MHz[0m
+[0;32mI (31) boot.esp32s2: SPI Mode       : DIO[0m
+[0;32mI (35) boot.esp32s2: SPI Flash Size : 4MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (43) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (59) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (65) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (72) boot: End of partition table[0m
+[0;32mI (75) esp_image: segment 0: paddr=00010020 vaddr=3f000020 size=2037ch (131964) map[0m
+[0;32mI (109) esp_image: segment 1: paddr=000303a4 vaddr=3ffc97e0 size=03afch ( 15100) load[0m
+[0;32mI (112) esp_image: segment 2: paddr=00033ea8 vaddr=40024000 size=0c170h ( 49520) load[0m
+[0;32mI (125) esp_image: segment 3: paddr=00040020 vaddr=40080020 size=9fe4ch (654924) map[0m
+[0;32mI (256) esp_image: segment 4: paddr=000dfe74 vaddr=40030170 size=09664h ( 38500) load[0m
+[0;32mI (266) esp_image: segment 5: paddr=000e94e0 vaddr=40070000 size=00040h (    64) load[0m
+[0;32mI (266) esp_image: segment 6: paddr=000e9528 vaddr=50000000 size=0005ch (    92) load[0m
+[0;32mI (280) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (280) boot: Disabling RNG early entropy source...[0m
+[0;32mI (290) cache: Instruction cache 	: size 8KB, 4Ways, cache line size 32Byte[0m
+[0;32mI (291) cache: Data cache 		: size 8KB, 4Ways, cache line size 32Byte[0m
+[0;32mI (306) cpu_start: Unicore app[0m
+[0;32mI (313) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (313) cpu_start: Pro cpu start user code[0m
+[0;32mI (313) cpu_start: cpu freq: 80000000 Hz[0m
+[0;32mI (315) app_init: Application information:[0m
+[0;32mI (319) app_init: Project name:     schwellenwert_irrig_sys_fw[0m
+[0;32mI (324) app_init: App version:      2505255-dirty[0m
+[0;32mI (329) app_init: Compile time:     Mar 13 2026 14:12:49[0m
+[0;32mI (334) app_init: ELF file SHA256:  a1fac83e3...[0m
+[0;32mI (338) app_init: ESP-IDF:          v6.1-dev-918-gb111c84f9e[0m
+[0;32mI (344) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (347) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (351) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (355) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (362) heap_init: At 3FFD2018 len 00029FE8 (167 KiB): RAM[0m
+[0;32mI (367) heap_init: At 3FFFC000 len 00003A10 (14 KiB): RAM[0m
+[0;32mI (372) heap_init: At 3FF9E040 len 00001FA8 (7 KiB): RTCRAM[0m
+[0;32mI (379) spi_flash: detected chip: generic[0m
+[0;32mI (381) spi_flash: flash io: dio[0m
+[0;32mI (396) main_task: Started on CPU0[0m
+[0;32mI (396) main_task: Calling app_main()[0m
+[0;32mI (416) sensor_node: ADC raw=3101  voltage=2.499V[0m
+[0;32mI (426) sensor_node: SHT40  temp=22.14°C  rh=40.19%[0m
+[0;32mI (426) sensor_node: -1965[0m
+[0;32mI (436) sensor_node: -1862[0m
+[0;32mI (456) sensor_node: -1904[0m
+[0;32mI (466) sensor_node: -2051[0m
+[0;32mI (476) sensor_node: -2041[0m
+[0;32mI (476) sensor_node: HX711 pre = -1964[0m
+[0;32mI (476) sensor_node: Pump cycle — activating for 4000 ms[0m
+[0;32mI (4476) sensor_node: -2038[0m
+[0;32mI (4486) sensor_node: -1926[0m
+[0;32mI (4496) sensor_node: -2033[0m
+[0;32mI (4516) sensor_node: -1989[0m
+[0;32mI (4526) sensor_node: -1855[0m
+[0;32mI (4536) wifi:wifi driver task: 3ffff8a0, prio:23, stack:6656, core=0[0m
+[0;32mI (4546) wifi:wifi firmware version: 6a8253a[0m
+[0;32mI (4546) wifi:wifi certification version: v7.0[0m
+[0;32mI (4546) wifi:config NVS flash: enabled[0m
+[0;32mI (4546) wifi:config nano formatting: disabled[0m
+[0;32mI (4546) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (4556) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (4556) wifi:Init management short buffer num: 32[0m
+[0;32mI (4566) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (4566) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (4576) wifi:Init static rx buffer num: 10[0m
+[0;32mI (4576) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (4586) wifi_init: rx ba win: 6[0m
+[0;32mI (4586) wifi_init: accept mbox: 6[0m
+[0;32mI (4586) wifi_init: tcpip mbox: 32[0m
+[0;32mI (4586) wifi_init: udp mbox: 6[0m
+[0;32mI (4596) wifi_init: tcp mbox: 6[0m
+[0;32mI (4596) wifi_init: tcp tx win: 5760[0m
+[0;32mI (4596) wifi_init: tcp rx win: 5760[0m
+[0;32mI (4606) wifi_init: tcp mss: 1440[0m
+[0;32mI (4606) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (4606) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (4616) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (4626) phy_init: phy_version 2622,670ac9c,Aug  7 2025,14:25:31[0m
+[0;32mI (4676) wifi:mode : sta (cc:8d:a2:94:c2:86)[0m
+[0;32mI (4676) wifi:enable tsf[0m
+[0;33mW (7106) sensor_node: Wi-Fi disconnected[0m
+[1;31mE (7106) sensor_node: Wi-Fi connection failed[0m
+[1;31mE (7106) sensor_node: Skipping upload – no Wi-Fi[0m
+[0;32mI (7106) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (4466) sensor_node: -2137[0m
+[0;32mI (4476) sensor_node: -2006[0m
+[0;32mI (4486) sensor_node: -2163[0m
+[0;32mI (4496) sensor_node: -2436[0m
+[0;32mI (4506) sensor_node: -2640[0m
+[0;32mI (4516) wifi:wifi driver task: 3ffff8a0, prio:23, stack:6656, core=0[0m
+[0;32mI (4526) wifi:wifi firmware version: 6a8253a[0m
+[0;32mI (4526) wifi:wifi certification version: v7.0[0m
+[0;32mI (4526) wifi:config NVS flash: enabled[0m
+[0;32mI (4526) wifi:config nano formatting: disabled[0m
+[0;32mI (4526) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (4536) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (4536) wifi:Init management short buffer num: 32[0m
+[0;32mI (4546) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (4546) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (4556) wifi:Init static rx buffer num: 10[0m
+[0;32mI (4556) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (4566) wifi_init: rx ba win: 6[0m
+[0;32mI (4566) wifi_init: accept mbox: 6[0m
+[0;32mI (4566) wifi_init: tcpip mbox: 32[0m
+[0;32mI (4566) wifi_init: udp mbox: 6[0m
+[0;32mI (4576) wifi_init: tcp mbox: 6[0m
+[0;32mI (4576) wifi_init: tcp tx win: 5760[0m
+[0;32mI (4576) wifi_init: tcp rx win: 5760[0m
+[0;32mI (4586) wifi_init: tcp mss: 1440[0m
+[0;32mI (4586) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (4586) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (4596) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (4606) phy_init: phy_version 2622,670ac9c,Aug  7 2025,14:25:31[0m
+[0;32mI (4656) wifi:mode : sta (cc:8d:a2:94:c2:86)[0m
+[0;32mI (4656) wifi:enable tsf[0m
+3
+[0;32mI (466) sensor_node: HX711 pre = -2861[0m
+[0;32mI (466) sensor_node: Pump cycle — activating for 4000 ms[0m
+[0;32mI (4466) sensor_node: -1795[0m
+[0;32mI (4476) sensor_node: -1765[0m
+[0;32mI (4486) sensor_node: -1810[0m
+[0;32mI (4496) sensor_node: -1940[0m
+[0;32mI (4506) sensor_node: -1965[0m
+[0;32mI (4516) wifi:wifi driver task: 3ffff8a0, prio:23, stack:6656, core=0[0m
+[0;32mI (4526) wifi:wifi firmware version: 6a8253a[0m
+[0;32mI (4526) wifi:wifi certification version: v7.0[0m
+[0;32mI (4526) wifi:config NVS flash: enabled[0m
+[0;32mI (4526) wifi:config nano formatting: disabled[0m
+[0;32mI (4526) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (4536) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (4536) wifi:Init management short buffer num: 32[0m
+[0;32mI (4546) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (4546) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (4556) wifi:Init static rx buffer num: 10[0m
+[0;32mI (4556) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (4566) wifi_init: rx ba win: 6[0m
+[0;32mI (4566) wifi_init: accept mbox: 6[0m
+[0;32mI (4566) wifi_init: tcpip mbox: 32[0m
+[0;32mI (4566) wifi_init: udp mbox: 6[0m
+[0;32mI (4576) wifi_init: tcp mbox: 6[0m
+[0;32mI (4576) wifi_init: tcp tx win: 5760[0m
+[0;32mI (4576) wifi_init: tcp rx win: 5760[0m
+[0;32mI (4586) wifi_init: tcp mss: 1440[0m
+[0;32mI (4586) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (4586) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (4596) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (4606) phy_init: phy_version 2622,670ac9c,Aug  7 2025,14:25:31[0m
+[0;32mI (4656) wifi:mode : sta (cc:8d:a2:94:c2:86)[0m
+[0;32mI (4656) wifi:enable tsf[0m
+[0;33mW (7086) sensor_node: Wi-Fi disconnected[0m
+[1;31mE (7086) sensor_node: Wi-Fi connection failed[0m
+[1;31mE (7086) sensor_node: Skipping upload – no Wi-Fi[0m
+[0;32mI (7086) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m

@@ -1,0 +1,78 @@
+{
+	"abstract" : true,
+	"artifacts" : 
+	[
+		{
+			"path" : "/Users/deges/Desktop/code/esp-idf/components/xtensa/esp32s2/libxt_hal.a"
+		}
+	],
+	"backtrace" : 2,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"add_prebuilt_library",
+			"set_property"
+		],
+		"files" : 
+		[
+			"/Users/deges/Desktop/code/esp-idf/tools/cmake/utilities.cmake",
+			"/Users/deges/Desktop/code/esp-idf/components/xtensa/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 66,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 402,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 408,
+				"parent" : 1
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"id" : "xtensa_xt_hal::@1daaaad7abe597e030f9",
+	"imported" : true,
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		}
+	],
+	"name" : "xtensa_xt_hal",
+	"nameOnDisk" : "libxt_hal.a",
+	"paths" : 
+	{
+		"build" : "esp-idf/xtensa",
+		"source" : "/Users/deges/Desktop/code/esp-idf/components/xtensa"
+	},
+	"sources" : [],
+	"type" : "STATIC_LIBRARY"
+}

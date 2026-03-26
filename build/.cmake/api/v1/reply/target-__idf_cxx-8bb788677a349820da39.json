@@ -1,0 +1,1523 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "esp-idf/cxx/libcxx.a"
+		}
+	],
+	"backtrace" : 2,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"idf_component_register",
+			"set_property",
+			"__component_set_dependencies",
+			"__component_set_all_dependencies",
+			"target_link_libraries",
+			"add_compile_options",
+			"add_cxx_compile_options",
+			"add_compile_definitions",
+			"include_directories"
+		],
+		"files" : 
+		[
+			"/Users/deges/Desktop/code/esp-idf/tools/cmake/component.cmake",
+			"/Users/deges/Desktop/code/esp-idf/components/cxx/CMakeLists.txt",
+			"/Users/deges/Desktop/code/esp-idf/tools/cmake/utilities.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 17,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 492,
+				"parent" : 1
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 525,
+				"parent" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 360,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 345,
+				"parent" : 4
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 363,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 342,
+				"parent" : 17
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 342,
+				"parent" : 17
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 63,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 67,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 92,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 343,
+				"parent" : 17
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 343,
+				"parent" : 17
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 70,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 71,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 95,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 477,
+				"parent" : 1
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 480,
+				"parent" : 1
+			},
+			{
+				"command" : 6,
+				"file" : 2,
+				"line" : 366,
+				"parent" : 71
+			},
+			{
+				"command" : 8,
+				"file" : 0,
+				"line" : 478,
+				"parent" : 1
+			},
+			{
+				"command" : 9,
+				"file" : 0,
+				"line" : 476,
+				"parent" : 1
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"compileDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 11,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 13,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 14,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 15,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 16,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 18,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 19,
+			"id" : "__idf_pthread::@52b2aa0be8fa4ca9e52e"
+		},
+		{
+			"backtrace" : 21,
+			"id" : "stdcpp_deps::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 22,
+			"id" : "libgcc_cxx::@fc68b7334ac9a9392d41"
+		}
+	],
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "@\"/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/toolchain/cxxflags\" -fdiagnostics-color=always"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-ffunction-sections"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-fdata-sections"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-Wall"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-Werror"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-Wno-error=unused-function"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-Wno-error=unused-variable"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-Wno-error=unused-but-set-variable"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-Wno-error=deprecated-declarations"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-Wextra"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-Wno-error=extra"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-Wno-unused-parameter"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-Wno-sign-compare"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-Wno-enum-conversion"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-gdwarf-4"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-ggdb"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-Og"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-fno-shrink-wrap"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-fmacro-prefix-map=/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw=."
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-fmacro-prefix-map=/Users/deges/Desktop/code/esp-idf=/IDF"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-fstrict-volatile-bitfields"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-fno-jump-tables"
+				},
+				{
+					"backtrace" : 70,
+					"fragment" : "-fno-tree-switch-conversion"
+				},
+				{
+					"backtrace" : 72,
+					"fragment" : "-std=gnu++26"
+				},
+				{
+					"backtrace" : 72,
+					"fragment" : "-fno-exceptions"
+				},
+				{
+					"backtrace" : 72,
+					"fragment" : "-fno-rtti"
+				},
+				{
+					"backtrace" : 72,
+					"fragment" : "-fuse-cxa-atexit"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 73,
+					"define" : "ESP_PLATFORM"
+				},
+				{
+					"backtrace" : 73,
+					"define" : "IDF_VER=\"v6.1-dev-918-gb111c84f9e\""
+				},
+				{
+					"backtrace" : 2,
+					"define" : "SOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "SOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ"
+				},
+				{
+					"backtrace" : 73,
+					"define" : "_GLIBCXX_HAVE_POSIX_SEMAPHORE"
+				},
+				{
+					"backtrace" : 73,
+					"define" : "_GLIBCXX_USE_POSIX_SEMAPHORE"
+				},
+				{
+					"backtrace" : 73,
+					"define" : "_GNU_SOURCE"
+				},
+				{
+					"backtrace" : 73,
+					"define" : "_POSIX_READER_WRITER_LOCKS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 74,
+					"path" : "/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/config"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_libc/platform_include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/config/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/config/include/freertos"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/config/xtensa/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/FreeRTOS-Kernel/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/freertos/esp_additions/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/include/soc"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/dma/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/ldo/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/debug_probe/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/etm/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/mspi_timing_tuning/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/power_supply/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/modem/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/include/soc/esp32s2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/port/esp32s2/."
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hw_support/port/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/heap/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/heap/tlsf"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/log/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/soc/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/soc/esp32s2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/soc/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/soc/esp32s2/register"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/hal/platform_port/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/hal/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/hal/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_rom/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_rom/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_rom/esp32s2/include/esp32s2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_rom/esp32s2"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_common/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_system/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_system/port/soc"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_system/port/include/private"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_stdio/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/xtensa/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/xtensa/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/xtensa/deprecated_include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_dma/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_dma/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_usb/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/esp_hal_usb/esp32s2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/include/apps"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/lwip/src/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/freertos/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/esp32xx/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/esp32xx/include/arch"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/lwip/port/esp32xx/include/sys"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "/Users/deges/Desktop/code/esp-idf/components/pthread/include"
+				}
+			],
+			"language" : "CXX",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"id" : "__idf_esp_timer::@08b57a33b2000f8ac4ee"
+		}
+	],
+	"id" : "__idf_cxx::@fc68b7334ac9a9392d41",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 23,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 24,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 25,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 26,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 27,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 28,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 29,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 30,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 31,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 32,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 33,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 34,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 21,
+			"id" : "stdcpp_deps::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 22,
+			"id" : "libgcc_cxx::@fc68b7334ac9a9392d41"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 23,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 24,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 25,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 26,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 27,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 28,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 29,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 30,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 31,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 32,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 33,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 34,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 35,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 36,
+			"id" : "__idf_pthread::@52b2aa0be8fa4ca9e52e"
+		},
+		{
+			"backtrace" : 37,
+			"fragment" : "-Wl,--wrap=__register_frame_info_bases"
+		},
+		{
+			"backtrace" : 38,
+			"fragment" : "-Wl,--wrap=__register_frame_info"
+		},
+		{
+			"backtrace" : 39,
+			"fragment" : "-Wl,--wrap=__register_frame"
+		},
+		{
+			"backtrace" : 40,
+			"fragment" : "-Wl,--wrap=__register_frame_info_table_bases"
+		},
+		{
+			"backtrace" : 41,
+			"fragment" : "-Wl,--wrap=__register_frame_info_table"
+		},
+		{
+			"backtrace" : 42,
+			"fragment" : "-Wl,--wrap=__register_frame_table"
+		},
+		{
+			"backtrace" : 43,
+			"fragment" : "-Wl,--wrap=__deregister_frame_info_bases"
+		},
+		{
+			"backtrace" : 44,
+			"fragment" : "-Wl,--wrap=__deregister_frame_info"
+		},
+		{
+			"backtrace" : 45,
+			"fragment" : "-Wl,--wrap=_Unwind_Find_FDE"
+		},
+		{
+			"backtrace" : 46,
+			"fragment" : "-Wl,--wrap=_Unwind_GetGR"
+		},
+		{
+			"backtrace" : 47,
+			"fragment" : "-Wl,--wrap=_Unwind_GetCFA"
+		},
+		{
+			"backtrace" : 48,
+			"fragment" : "-Wl,--wrap=_Unwind_GetIP"
+		},
+		{
+			"backtrace" : 49,
+			"fragment" : "-Wl,--wrap=_Unwind_GetIPInfo"
+		},
+		{
+			"backtrace" : 50,
+			"fragment" : "-Wl,--wrap=_Unwind_GetRegionStart"
+		},
+		{
+			"backtrace" : 51,
+			"fragment" : "-Wl,--wrap=_Unwind_GetDataRelBase"
+		},
+		{
+			"backtrace" : 52,
+			"fragment" : "-Wl,--wrap=_Unwind_GetTextRelBase"
+		},
+		{
+			"backtrace" : 53,
+			"fragment" : "-Wl,--wrap=_Unwind_SetIP"
+		},
+		{
+			"backtrace" : 54,
+			"fragment" : "-Wl,--wrap=_Unwind_SetGR"
+		},
+		{
+			"backtrace" : 55,
+			"fragment" : "-Wl,--wrap=_Unwind_GetLanguageSpecificData"
+		},
+		{
+			"backtrace" : 56,
+			"fragment" : "-Wl,--wrap=_Unwind_FindEnclosingFunction"
+		},
+		{
+			"backtrace" : 57,
+			"fragment" : "-Wl,--wrap=_Unwind_Resume"
+		},
+		{
+			"backtrace" : 58,
+			"fragment" : "-Wl,--wrap=_Unwind_RaiseException"
+		},
+		{
+			"backtrace" : 59,
+			"fragment" : "-Wl,--wrap=_Unwind_DeleteException"
+		},
+		{
+			"backtrace" : 60,
+			"fragment" : "-Wl,--wrap=_Unwind_ForcedUnwind"
+		},
+		{
+			"backtrace" : 61,
+			"fragment" : "-Wl,--wrap=_Unwind_Resume_or_Rethrow"
+		},
+		{
+			"backtrace" : 62,
+			"fragment" : "-Wl,--wrap=_Unwind_Backtrace"
+		},
+		{
+			"backtrace" : 63,
+			"fragment" : "-Wl,--wrap=__cxa_call_unexpected"
+		},
+		{
+			"backtrace" : 64,
+			"fragment" : "-Wl,--wrap=__gxx_personality_v0"
+		},
+		{
+			"backtrace" : 65,
+			"fragment" : "-Wl,--wrap=__cxa_throw"
+		},
+		{
+			"backtrace" : 66,
+			"fragment" : "-Wl,--wrap=__cxa_allocate_exception"
+		},
+		{
+			"backtrace" : 20,
+			"fragment" : "stdc++"
+		},
+		{
+			"backtrace" : 20,
+			"fragment" : "gcc"
+		},
+		{
+			"backtrace" : 21,
+			"id" : "stdcpp_deps::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 67,
+			"fragment" : "-u __cxa_guard_dummy"
+		},
+		{
+			"backtrace" : 68,
+			"fragment" : "-u __cxx_init_dummy"
+		},
+		{
+			"backtrace" : 22,
+			"id" : "libgcc_cxx::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 69,
+			"fragment" : "-u __cxx_fatal_exception"
+		}
+	],
+	"linkLibraries" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "__idf_esp_libc::@076e7d0e3edaedfc2b27"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "__idf_freertos::@7334568587001871092c"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "__idf_esp_hw_support::@ce4791f5a7554c569ddb"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "__idf_heap::@a3bf99b7c47be461ad9f"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "__idf_log::@d5e1aa0ef4e3c98c8a70"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "__idf_soc::@824f1541829f13857909"
+		},
+		{
+			"backtrace" : 11,
+			"id" : "__idf_hal::@41c1a00f56cd1e9ede18"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "__idf_esp_rom::@c269e361cd87ad81e927"
+		},
+		{
+			"backtrace" : 13,
+			"id" : "__idf_esp_common::@5ba0aac035ae9b4e20a4"
+		},
+		{
+			"backtrace" : 14,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 15,
+			"id" : "__idf_esp_stdio::@d00d292f591bb0aad147"
+		},
+		{
+			"backtrace" : 16,
+			"id" : "__idf_xtensa::@1daaaad7abe597e030f9"
+		},
+		{
+			"backtrace" : 18,
+			"id" : "__idf_esp_system::@874df54e61e20112dfd4"
+		},
+		{
+			"backtrace" : 19,
+			"id" : "__idf_pthread::@52b2aa0be8fa4ca9e52e"
+		},
+		{
+			"backtrace" : 20,
+			"fragment" : "stdc++"
+		},
+		{
+			"backtrace" : 20,
+			"fragment" : "gcc"
+		},
+		{
+			"backtrace" : 21,
+			"id" : "stdcpp_deps::@fc68b7334ac9a9392d41"
+		},
+		{
+			"backtrace" : 22,
+			"id" : "libgcc_cxx::@fc68b7334ac9a9392d41"
+		}
+	],
+	"name" : "__idf_cxx",
+	"nameOnDisk" : "libcxx.a",
+	"paths" : 
+	{
+		"build" : "esp-idf/cxx",
+		"source" : "/Users/deges/Desktop/code/esp-idf/components/cxx"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "/Users/deges/Desktop/code/esp-idf/components/cxx/cxx_exception_stubs.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "/Users/deges/Desktop/code/esp-idf/components/cxx/cxx_guards.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "/Users/deges/Desktop/code/esp-idf/components/cxx/cxx_init.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

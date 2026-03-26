@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/CMakeFiles/bootloader
+/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/CMakeFiles/bootloader.rule
+/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/CMakeFiles/bootloader-complete.rule
+/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

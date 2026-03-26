@@ -1,0 +1,74 @@
+{
+	"abstract" : true,
+	"artifacts" : 
+	[
+		{
+			"path" : "/Users/deges/.espressif/python_env/idf6.1_py3.14_env/bin/python"
+		}
+	],
+	"backtrace" : 5,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"include",
+			"find_package"
+		],
+		"files" : 
+		[
+			"/opt/homebrew/share/cmake/Modules/FindPython/Support.cmake",
+			"/opt/homebrew/share/cmake/Modules/FindPython3.cmake",
+			"/Users/deges/Desktop/code/esp-idf/components/mbedtls/mbedtls/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 115,
+				"parent" : 0
+			},
+			{
+				"file" : 1,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 671,
+				"parent" : 2
+			},
+			{
+				"file" : 0,
+				"parent" : 3
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 4214,
+				"parent" : 4
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"id" : "Python3::InterpreterMultiConfig::@b8f87a1a94d8d9bb59bb",
+	"imported" : true,
+	"local" : true,
+	"name" : "Python3::InterpreterMultiConfig",
+	"nameOnDisk" : "python",
+	"paths" : 
+	{
+		"build" : "esp-idf/mbedtls/mbedtls",
+		"source" : "/Users/deges/Desktop/code/esp-idf/components/mbedtls/mbedtls"
+	},
+	"sources" : [],
+	"type" : "EXECUTABLE"
+}

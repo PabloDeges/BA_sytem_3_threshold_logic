@@ -1,0 +1,1088 @@
+Command: cmake -G Ninja -B /Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/Users/deges/.espressif/python_env/idf6.1_py3.14_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw
+Configuration Report                                                                                                          
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+   Parser Version: 1                                                                                                          
+   Verbosity: default                                                                                                         
+   Defaults policy: sdkconfig                                                                                                 
+   Status: Finished with notifications                                                                                        
+                                                                                                                              
+  Disabled Symbols/Choices With User-Set Value                                                                                
+   ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────   
+    * IDF_TARGET (defined at /Users/deges/Desktop/code/esp-idf/Kconfig:68) with user-set value esp32s2 from                   
+    /var/folders/xm/82xpccvx651bggfvx57v0qvw0000gp/T/kconfgen_tmpysnrujb2                                                     
+    * ESPTOOLPY_FLASHSIZE (defined at /Users/deges/Desktop/code/esp-idf/components/esptool_py/Kconfig.projbuild:136) with     
+    user-set value 4MB from /var/folders/xm/82xpccvx651bggfvx57v0qvw0000gp/T/kconfgen_tmpysnrujb2                             
+    * ESP_DEFAULT_CPU_FREQ_MHZ (defined at                                                                                    
+    /Users/deges/Desktop/code/esp-idf/components/esp_system/./port/soc/esp32s2/Kconfig.cpu:19) with user-set value 80 from    
+    /var/folders/xm/82xpccvx651bggfvx57v0qvw0000gp/T/kconfgen_tmpysnrujb2                                                     
+   ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────   
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+CMake Warning at /Users/deges/Desktop/code/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/Users/deges/Desktop/code/esp-idf/components/esp_wifi/wifi_apps/roaming_app/include'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  /Users/deges/Desktop/code/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /Users/deges/Desktop/code/esp-idf/CMakeLists.txt:342 (__component_validation_run_checks)
+
+
+CMake Warning at /Users/deges/Desktop/code/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/Users/deges/Desktop/code/esp-idf/components/esp_wifi/wifi_apps/roaming_app/src'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  /Users/deges/Desktop/code/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /Users/deges/Desktop/code/esp-idf/CMakeLists.txt:342 (__component_validation_run_checks)
+
+
+CMake Warning at /Users/deges/Desktop/code/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/Users/deges/Desktop/code/esp-idf/components/wpa_supplicant/src' belongs
+  to component wpa_supplicant but is being used by component esp_wifi.  It is
+  recommended to define the component dependency for esp_wifi on the
+  component wpa_supplicant, i.e.  'idf_component_register(...  PRIV_REQUIRES
+  wpa_supplicant)' in the CMakeLists.txt of esp_wifi, and specify the
+  included directory as idf_component_register(...  PRIV_INCLUDE_DIRS <dir
+  relative to component>) in the CMakeLists.txt of component wpa_supplicant.
+Call Stack (most recent call first):
+  /Users/deges/Desktop/code/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /Users/deges/Desktop/code/esp-idf/CMakeLists.txt:342 (__component_validation_run_checks)
+
+
+CMake Warning at /Users/deges/Desktop/code/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/Users/deges/Desktop/code/esp-idf/components/wpa_supplicant/esp_supplicant/src'
+  belongs to component wpa_supplicant but is being used by component
+  esp_wifi.  It is recommended to define the component dependency for
+  esp_wifi on the component wpa_supplicant, i.e.  'idf_component_register(...
+  PRIV_REQUIRES wpa_supplicant)' in the CMakeLists.txt of esp_wifi, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component wpa_supplicant.
+Call Stack (most recent call first):
+  /Users/deges/Desktop/code/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /Users/deges/Desktop/code/esp-idf/CMakeLists.txt:342 (__component_validation_run_checks)
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_app_trace".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_app_trace".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_app_update".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_app_update".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_bootloader".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_bootloader".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_bootloader_support".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_bootloader_support".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_bt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_bt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_cmock".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_cmock".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_console".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_console".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_cxx".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_cxx".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_driver".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_driver".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_efuse".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_efuse".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp-tls".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp-tls".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_adc".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_adc".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_app_format".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_app_format".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_blockdev".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_blockdev".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target
+  "___idf_esp_bootloader_format".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target
+  "___idf_esp_bootloader_format".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_coex".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_coex".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_common".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_common".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_ana_cmpr".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_ana_cmpr".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target
+  "___idf_esp_driver_bitscrambler".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target
+  "___idf_esp_driver_bitscrambler".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_cam".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_cam".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_dac".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_dac".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_gpio".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_gpio".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_gptimer".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_gptimer".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_i2c".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_i2c".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_i2s".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_i2s".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_i3c".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_i3c".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_isp".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_isp".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_jpeg".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_jpeg".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_ledc".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_ledc".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_mcpwm".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_mcpwm".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_parlio".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_parlio".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_pcnt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_pcnt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_ppa".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_ppa".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_rmt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_rmt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_sd_intf".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_sd_intf".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_sdio".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_sdio".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_sdm".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_sdm".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_sdmmc".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_sdmmc".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_sdspi".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_sdspi".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_spi".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_spi".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target
+  "___idf_esp_driver_touch_sens".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target
+  "___idf_esp_driver_touch_sens".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_tsens".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_tsens".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_twai".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_twai".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_uart".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_driver_uart".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target
+  "___idf_esp_driver_usb_serial_jtag".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target
+  "___idf_esp_driver_usb_serial_jtag".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_eth".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_eth".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_event".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_event".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_gdbstub".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_gdbstub".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_cam".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_cam".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_dma".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_dma".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_emac".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_emac".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_i2c".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_i2c".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_i2s".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_i2s".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_jpeg".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_jpeg".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_lcd".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_lcd".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_mcpwm".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_mcpwm".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_mspi".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_mspi".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_parlio".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_parlio".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_pcnt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_pcnt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_rmt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_rmt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_timg".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_timg".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_usb".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_usb".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_wdt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hal_wdt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hid".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hid".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_http_client".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_http_client".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_http_server".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_http_server".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_https_ota".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_https_ota".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_https_server".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_https_server".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hw_support".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_hw_support".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_lcd".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_lcd".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_libc".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_libc".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_local_ctrl".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_local_ctrl".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_mm".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_mm".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_netif".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_netif".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_netif_stack".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_netif_stack".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_partition".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_partition".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_phy".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_phy".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_pm".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_pm".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_psram".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_psram".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_ringbuf".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_ringbuf".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_rom".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_rom".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_security".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_security".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_stdio".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_stdio".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_system".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_system".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_tee".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_tee".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_timer".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_timer".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_trace".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_trace".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target
+  "___idf_esp_usb_cdc_rom_console".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target
+  "___idf_esp_usb_cdc_rom_console".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_wifi".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esp_wifi".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_espcoredump".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_espcoredump".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esptool_py".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_esptool_py".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_fatfs".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_fatfs".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_freertos".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_freertos".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_hal".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_hal".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_heap".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_heap".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_http_parser".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_http_parser".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_idf_test".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_idf_test".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_ieee802154".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_ieee802154".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_linux".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_linux".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_log".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_log".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_lwip".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_lwip".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_main".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_main".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_mbedtls".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_mbedtls".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_nvs_flash".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_nvs_flash".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_nvs_sec_provider".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_nvs_sec_provider".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_openthread".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_openthread".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_partition_table".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_partition_table".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_perfmon".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_perfmon".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_protobuf-c".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_protobuf-c".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_protocomm".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_protocomm".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_pthread".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_pthread".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_riscv".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_riscv".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_rt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_rt".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_sdmmc".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_sdmmc".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_soc".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_soc".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_spi_flash".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_spi_flash".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_spiffs".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_spiffs".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_tcp_transport".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_tcp_transport".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_ulp".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_ulp".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_unity".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_unity".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_vfs".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_vfs".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_wear_levelling".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_wear_levelling".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_wpa_supplicant".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_wpa_supplicant".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_xtensa".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "___idf_xtensa".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "__idf_build_target".
+
+
+CMake Error in CMakeLists.txt:
+  IMPORTED_LOCATION not set for imported target "__idf_build_target".
+
+

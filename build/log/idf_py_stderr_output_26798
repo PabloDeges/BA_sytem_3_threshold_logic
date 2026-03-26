@@ -1,0 +1,4 @@
+Command: cmake -G Ninja -B /Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/Users/deges/.espressif/python_env/idf6.1_py3.14_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /Users/deges/Desktop/code/esp-idf/projects/schwellenwert_irrig_sys_fw
+CMake Error: Error: generator : Ninja
+Does not match the generator used previously: Unix Makefiles
+Either remove the CMakeCache.txt file and CMakeFiles directory or choose a different binary directory.

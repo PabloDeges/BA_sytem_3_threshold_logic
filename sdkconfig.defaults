@@ -1,0 +1,23 @@
+# Target
+CONFIG_IDF_TARGET="esp32s2"
+
+# Use 240 MHz for active phase, drop on sleep
+CONFIG_ESP32S2_DEFAULT_CPU_FREQ_MHZ=80
+
+# HTTP client — enable HTTPS support (optional but recommended)
+CONFIG_ESP_HTTP_CLIENT_ENABLE_HTTPS=y
+
+# Reduce log level in production (change to INFO or DEBUG while developing)
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+
+# Deep sleep current reduction: power down ROM and RAM
+CONFIG_ESP_SLEEP_POWER_DOWN_FLASH=y
+CONFIG_ESP32S2_DEEP_SLEEP_WAKEUP_DELAY=2000
+
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="4MB"
+
+# pm enable for cpu speed config
+CONFIG_PM_ENABLE=y
+CONFIG_FREERTOS_USE_TICKLESS_IDLE=n
+
